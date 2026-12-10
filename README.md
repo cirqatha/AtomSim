@@ -73,4 +73,3 @@ Then open `http://localhost:5173` in your browser.
 
 - [Three.js](https://threejs.org/) — 3D rendering
 - [Vite](https://vitejs.dev/) — build tool
-- Raw documentation and no AI-generated code 💪
